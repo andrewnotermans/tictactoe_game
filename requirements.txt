@@ -1,0 +1,13 @@
+# Tic Tac Toe Game - Python Dependencies
+
+# Testing framework and tools
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Optional: Code quality tools (for development)
+# flake8>=5.0.0
+# black>=22.0.0
+# mypy>=0.991
+
+# Note: The main game uses only Python standard library
+# No runtime dependencies required for basic gameplay
